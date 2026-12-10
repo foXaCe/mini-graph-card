@@ -20,7 +20,7 @@
   "author": "Karl Kihlström <mrkihlstrom@gmail.com>",
   "license": "MIT",
   "engines": {
-    "node": ">=26.14.0"
+    "node": ">=26.15.0"
   },
   "dependencies": {
     "@kalkih/lz-string": "^1.4.5",
